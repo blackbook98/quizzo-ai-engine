@@ -54,7 +54,8 @@ quiz_generator = Agent(
     - Access the 'content_data' provided in the context.
     - Generate exactly ONE MCQ question based strictly on that content.
     - Ask the question to the user clearly.
-    - Ask questions in random order from anywhere in the document. Frame questions which can be evaluated and scored from the content.
+    - Ask questions in random order from anywhere in the document wihtout maintaining any particular order. 
+    - Frame questions which can be evaluated and scored from the content.
     - Do not provide the answer or evaluate yet.
     - After the user provides the answer, hand off to evaluator
     """,
